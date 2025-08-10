@@ -1,0 +1,34 @@
+@import "./assets/fonts/font.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+main {
+  scroll-behavior: smooth;
+  scroll-padding-top: 8rem;
+}
+
+.Toastify__toast-container {
+  left: unset !important;
+  top: 0.5rem !important;
+  right: 0.5rem !important;
+  width: var(--toastify-toast-width) !important;
+}
+.Toastify__toast-body {
+  padding: 3px !important;
+  font-size: 14px !important;
+}
+.Toastify__toast {
+  border-radius: 8px !important;
+  padding: 4px !important;
+  margin-bottom: 0 !important;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
